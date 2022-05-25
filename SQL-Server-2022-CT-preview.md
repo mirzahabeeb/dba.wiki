@@ -6,7 +6,7 @@ Welcome to the dba wiki!
 https://cloudblogs.microsoft.com/sqlserver/2022/05/24/announcing-sql-server-2022-public-preview-azure-enabled-with-continued-performance-and-security-innovation/
 
 
-### SQL Server 2022 is the most Azure-enabled release of SQL Server yet, with continued innovation across performance, security, and availability. It is part of the [Microsoft Intelligent Data Platform](https://aka.ms/BuildMay22/DataBlog), which unifies operational databases, analytics, and data governance.  
+###  SQL Server 2022 is the most Azure-enabled release of SQL Server yet, with continued innovation across performance, security, and availability. It is part of the [Microsoft Intelligent Data Platform](https://aka.ms/BuildMay22/DataBlog), which unifies operational databases, analytics, and data governance.  
 
 SQL Server 2022 integrates with Azure Synapse Link and Microsoft Purview to enable customers to drive deeper insights, predictions, and governance from their data at scale. Cloud integration is enhanced with managed disaster recovery (DR) to Azure SQL Managed Instance, along with near real-time analytics, allowing database administrators to manage their data estates with greater flexibility and minimal impact to the end-user. Performance and scalability are automatically enhanced via built-in query intelligence.
 
@@ -25,4 +25,4 @@ Top-requested features for SQL Server 2022 EAP applicants included:
 Multi-write replication: We are automating the last-writer wins rule. Now, when a conflict is detected, the most recent modification time will be chosen to be persisted on all replicas. This helps keep your multi-write scenarios running smoothly.
 [Data lake virtualization and object storage](https://docs.microsoft.com/en-us/sql/sql-server/what-s-new-in-sql-server-2022?view=sql-server-ver16#analytics): Query any data lake and backup/restore SQL to S3-compatible object storage.
 [JavaScript Object Notation (JSON) data](https://docs.microsoft.com/en-us/sql/sql-server/what-s-new-in-sql-server-2022?view=sql-server-ver16#analytics): New JSON functions to increase the ability to query and manipulate JSON data.
-[Memory and concurrency](https://docs.microsoft.com/en-us/sql/sql-server/what-s-new-in-sql-server-2022?view=sql-server-ver16#management): In-memory online transaction processing (OLTP) memory enhancements and system page latch concurrency enhancements. ### 
+[Memory and concurrency](https://docs.microsoft.com/en-us/sql/sql-server/what-s-new-in-sql-server-2022?view=sql-server-ver16#management): In-memory online transaction processing (OLTP) memory enhancements and system page latch concurrency enhancements. 
